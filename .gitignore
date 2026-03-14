@@ -1,6 +1,7 @@
 venv/
-graphs/ 
+graphs/
 logs/
+reports/
 
 *.ipynb
 *.parquet
